@@ -258,7 +258,7 @@ if __name__ == "__main__":
     ║         YaraForge v1.0 - Starting Up          ║
     ║   YARA Rule Generator & Testing Platform      ║
     ╠═══════════════════════════════════════════════╣
-    ║  Dashboard:   http://127.0.0.1:5000           ║
+    ║  Dashboard:   http://127.0.0.1:5001           ║
     ╚═══════════════════════════════════════════════╝
     """)
     debug_mode = os.environ.get("FLASK_DEBUG", "").lower() in ("1", "true", "yes")
