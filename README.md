@@ -244,5 +244,7 @@ This project is licensed under the MIT License — see the [LICENSE](LICENSE) fo
 
 Built by [Rootless-Ghost](https://github.com/Rootless-Ghost) 
 
+Part of the **Nebula Forge** security tools suite.
+
 </div>
 
